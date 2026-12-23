@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Demo video** | _link coming soon_ |
+| **Demo video** | https://youtu.be/8BjPv55S_1s?si=bDvNfVh8uhWm2uFk |
 | **Track** | Agentic Payments & AI |
 | **Chain award** | Best use of Arc |
 | **Team** | Shriyaa Balaji, Ishan Guthikonda, Anubhuti Mittal |

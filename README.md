@@ -2,11 +2,9 @@
 
 **A spending firewall for AI agents that pay with USDC.** Owners set rules in plain English (budgets, approved sellers, ask-me-first limits), and Wallet Buddy enforces them before every x402 nanopayment from a Circle Agent Wallet. Risky payments are escrowed on Arc until the owner says yes, and every decision is logged on Arc.
 
-| | |
 |---|---|
 | **Demo video** | https://youtu.be/8BjPv55S_1s?si=bDvNfVh8uhWm2uFk |
 | **Track** | Agentic Payments & AI |
-| **Chain award** | Best use of Arc |
 | **Team** | Shriyaa Balaji, Ishan Guthikonda, Anubhuti Mittal |
 | **Built with** | Circle Agent Wallets (CLI), Circle Gateway nanopayments, x402, USDC, Arc testnet, Solidity + Foundry, Claude, MCP, WebAuthn passkeys, Textbelt SMS, Next.js, Node, SQLite |
 
